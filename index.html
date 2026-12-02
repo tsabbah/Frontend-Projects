@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Front-end Projects | Tareq Sabbah</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Segoe UI", Arial, sans-serif; background: #0f172a; color: #e2e8f0; min-height: 100vh; padding: 48px 20px; }
+    header { text-align: center; margin-bottom: 40px; }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    header p { color: #94a3b8; }
+    main { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; max-width: 1100px; margin: 0 auto; }
+    a.card { display: block; background: #1e293b; border: 1px solid #334155; border-radius: 12px; overflow: hidden; color: inherit; text-decoration: none; transition: transform .2s, border-color .2s; }
+    a.card:hover { transform: translateY(-4px); border-color: #60a5fa; }
+    a.card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; display: block; }
+    a.card div { padding: 16px; }
+    a.card h2 { font-size: 1.1rem; margin-bottom: 6px; }
+    a.card span { color: #94a3b8; font-size: .9rem; }
+    footer { text-align: center; margin-top: 40px; color: #94a3b8; }
+    footer a { color: #60a5fa; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Front-end Projects</h1>
+    <p>HTML &amp; CSS pages by Tareq Sabbah</p>
+  </header>
+  <main>
+    <a class="card" href="Aluminum-Pearl-Blue/index.html">
+      <img src="screenshots/Aluminum-Pearl-Blue.png" alt="Aluminum Pearl Blue">
+      <div><h2>Aluminum Pearl - Blue</h2><span>Arabic RTL company page with a glass effect</span></div>
+    </a>
+    <a class="card" href="Aluminum-Pearl-Dark/index.html">
+      <img src="screenshots/Aluminum-Pearl-Dark.png" alt="Aluminum Pearl Dark">
+      <div><h2>Aluminum Pearl - Dark</h2><span>Arabic RTL company page with a dark theme</span></div>
+    </a>
+    <a class="card" href="Products-Portfolio/index.html">
+      <img src="screenshots/Products-Portfolio.png" alt="Products Portfolio">
+      <div><h2>Products Portfolio</h2><span>Six product cards with a navigation bar</span></div>
+    </a>
+  </main>
+  <footer>
+    <p><a href="https://github.com/tsabbah/Frontend-Projects">Source code on GitHub</a></p>
+  </footer>
+</body>
+</html>
