@@ -1,0 +1,185 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url(../img/صفا-المنيوم-الصناعية-1.webp);
+    background-repeat: no-repeat;
+    background-size: 107%;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+header{
+      background-color:  rgba(7, 7, 29, 0.4);
+          transition: background 0.5s, box-shadow 0.5s;
+}
+header.scrolled {
+    background: rgba(0, 0, 0, 0.85);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+header ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    padding: 15px;
+}
+
+header ul li {
+   list-style: none;
+   transition: tranform 1s;
+}
+header ul li:hover {
+    transform: scale(1.2);
+    color:rgba(255, 68, 0, 0.714)
+}
+
+header ul li a {
+    text-shadow: 0 0 10px cyan;
+}
+
+header ul li a:hover {
+    transform: scale(1.2);
+    color: orangered;
+    text-shadow: 0 0 10px cyan;
+
+}
+header ul {
+    display: flex;
+    flex-direction: row-reverse;
+}
+ul li a i{
+    margin-left:7px ;
+text-shadow: 0 0 15px cyan;
+}
+.navbar .logo a{
+    color: white;
+    text-decoration: none;
+    font-size: 35px;
+    font-style:bold;
+    font-weight: bold;
+        color: orangered;
+         text-shadow: 0 0 10px orangered;
+    transition: 0.3s;
+    animation: textFade 2.5s ease;
+
+}
+
+.navbar .logo a:hover {
+    color: cyan;
+    text-shadow: 0 0 15px cyan;
+}
+
+.navbar .logo {
+   display: flex;
+   align-items: center;
+   transition: transform 0.8s;
+}
+.navbar .logo:hover {
+   transform: scale(1.2);
+  color: cyan
+}
+.navbar .logo a:hover {
+   color:orangered
+}
+
+.sectionOne .photo{
+    width: 400px;
+    height: 400px;
+    background-color: rgba(0, 0, 1, 0.621);
+    background-image: url(../img/اللؤلؤة-removebg-preview.png);
+    background-size: 100%;
+    box-shadow: 0 6px 15px rgba(20, 5, 5, 0.9);
+    margin-top: 100px;
+    border:2px solid black;
+   transition:  transform 1s ;
+    
+}
+
+.sectionOne .photo img :hover{
+
+    box-shadow: 0 0 15px orangered;
+    transform: scale(1);
+}
+.sectionOne{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   height: 100vh;
+}
+
+.sectionOne p{
+    color: black;
+    width: 400px;
+    font-size: 20px;
+    flex-direction: row-reverse;
+    justify-content: center;
+    font-weight: bold;
+        text-align: center;
+        background-color: rgba(255, 255, 255, 0.73);
+        height: 450px;
+        border-radius: 10px;
+        margin-left: auto;
+        padding: 20px;
+       transition:  transform 0.3s ;
+       text-align: right;
+      direction: rtl;
+      box-shadow: 0 0 15px cyan;
+      
+}
+
+.sectionOne p:hover{
+transform: scale(1.2);
+
+    box-shadow: 0 0 15px orangered;
+}
+.listSection{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.listSection .bott a{
+ text-decoration: none;
+color: rgb(8, 100, 178);
+font-size: 30px;
+font-weight: bold;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content:space-around;
+flex-direction: column;
+gap: 5px;
+}
+
+.bott{
+    background-color: rgba(255, 255, 255, 0.863);
+    width: 150px;
+    height: 150px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 1s;
+    margin-bottom: 80px;
+    border: 3px solid rgba(0, 51, 255, 0.425);
+box-shadow: 0 0 15px cyan;
+}
+.bott:hover{
+    transform: scale(1.2);
+        border: 4px solid rgba(255, 68, 0, 0.611);
+background-color:orangered;
+box-shadow: 0 0 15px cyan;
+}
+

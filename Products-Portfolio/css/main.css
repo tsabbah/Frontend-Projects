@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    border: 0;
+    box-sizing: 0;
+}
+
+.clr{
+clear: both;
+}
+
+
+.navbar{
+background-color:dimgray;
+}
+
+.logo img{
+    width: 30%;
+margin-top: 5px;
+margin-left: 30px;
+}
+.logo{
+    float: left;
+    background-color:black;
+}
+
+.list{
+    float: right;
+   
+
+}
+
+.list ul li{
+    list-style-type: none;
+    float: left;
+}
+.list ul li a{
+    text-decoration: none;
+    margin-right:10px ;
+    color: white;
+    text-transform: uppercase;
+}
+.container{
+    background-color:black;
+    width: 70%;
+    height: 40%;
+    margin: auto;
+}
+.container2{
+    
+}
+.port_item{
+    text-align: center;
+    float: left;
+width: 33.330%;   
+}
+.container2{
+    
+    padding: 30px;
+   
+}
+p{
+    padding: 25px;
+}
+
+.container3{
+    background-color:azure;
+    padding: 25px;
+    margin: 15px;
+    text-align: center;
+}
+
+.por{
+    padding: 20px;
+    text-align: center;
+}
+.portfolio{
+    background-color: blue;
+}
+
+img{
+    width: 400px;
+}

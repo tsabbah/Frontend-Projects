@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+
+.navbar{
+    background-image: url(../photo/8b05ec7a-807b-43d6-a16d-b6d612e77986.png);
+overflow: hidden;
+position: sticky;
+}
+
+.container{
+    margin: auto;
+width: 85%;
+text-align: center;
+margin-top:0;
+
+}
+
+
+.head{
+    float: left;
+    width: fit-content;
+}
+.list{
+    float: right;
+    margin-top: 50px;
+}
+
+.list ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+margin-top: 20px;
+}
+
+.list ul a{
+color:white;
+text-decoration: none;
+list-style: none;
+font-size: larger;
+font-size: 25px;
+}
+
+.adress{
+    color: white;
+    width:fit-content;
+    float: left;
+    margin-top: 50px;
+    font-size: 20px;
+}
+
+.loloa{
+    height: 700px;
+    background-color: black;
+}
+
+
+.img{
+    background-image: url(../photo/8b05ec7a-807b-43d6-a16d-b6d612e77986.png);
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.listlist{
+    overflow: hidden;
+    width:fit-content;
+    float: right;
+    margin-top: 10px;
+}
+
+.listlist ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.listlist ul li a{
+background-color:white;
+font-size: 20px;
+line-height: 65px;
+padding: 20px;
+border-radius: 50%; 
+}
+
+.listlist ul li {    
+    margin-top: 80px;
+   
+}
+
+.photo2 img{
+   float: left;
+    width: 500px;
+    height: 500px;
+border-radius: 30%;
+padding-right: 60px;
+}
+
+.title{
+    font-size: 40px;
+    float: right;
+    width: fit-content;
+    margin-top: 80px;
+    color:white;
+    margin-left: 90px;
+}
+.tit1{
+    color:rgb(86, 86, 241);
+  
+}
+.add1{
+    color: rgb(86, 86, 241);
+}
+
+.smallimg{
+    background-color: white;
+    border-radius: 25%;
+    width: 200px;
+    height: 200px;
+    float: left;
+    text-align: center;
+   position: relative;
+   right: 600px;
+   top: 450px;
+}
+
+.paragraf{
+    float:right;
+    width: 30%;
+    height: 10%;
+    margin-left: 90px;
+    font-size: 20px;
+    color: white;
+    margin-top:20px;
+}
+.parg2{
+    width: fit-content;
+  margin-left: 150px;
+    color: white;
+    margin-top: 100px;
+    font-size: 30px;
+   
+}
